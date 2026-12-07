@@ -1,0 +1,6 @@
+{
+  "name": "Jade Martin--Netteland — Bilingual Voice Assistant",
+  "description": "Minimalist bilingual English and French voice assistant for Jade Martin--Netteland, Business Engineering Master's candidate.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
